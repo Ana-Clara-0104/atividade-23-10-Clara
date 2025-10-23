@@ -1,0 +1,42 @@
+.Titulo {
+     text-align: center;
+     font-family: sans-serif;
+}
+
+
+.subtitulo {
+    text-align: center;
+    font-family: sans-serif;
+}
+
+
+.ai {
+    text-align: center;
+    color: rgb(243, 3, 3);
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.ia {
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+}
+p{
+    line-height: 0.15;
+}
+
+#aiai {
+    text-align: center;
+    color: rgb(55, 127, 55);
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.haha {
+    text-align: center;
+    color: darkblue;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.hehe {
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+}
